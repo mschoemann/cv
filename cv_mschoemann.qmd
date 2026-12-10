@@ -551,7 +551,7 @@ make_ordered_list_filtered(service, "professional")
 ## Peer Reviewer
 
 \begin{center}
-Completed 35 journal reviews (2019 - present)
+Completed 36 journal reviews (2019 - present)
 
 \textit{List of Journals}
 \end{center}
